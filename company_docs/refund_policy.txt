@@ -1,0 +1,4 @@
+COMPANY REFUND & ESCALATION POLICY:
+1. Orders under $50 can be refunded automatically if requested within 30 days.
+2. Any refund request of $50 or more MUST be paused and approved by a human manager.
+3. Angry or legal escalation emails must be flagged as HIGH PRIORITY.
